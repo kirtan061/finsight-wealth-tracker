@@ -1,18 +1,19 @@
-# FinSight — Cashflow & Wealth Analytics
+# FinSight — Personal Cashflow & Budget Ledger
 
-A responsive fintech dashboard for multi-currency (`INR`, `GBP`, `USD`) cashflow tracking, allocation analytics, and CSV reporting built with **React + Vite + Tailwind CSS**.
+A lightweight multi-currency (`INR`, `GBP`, `USD`) personal cashflow ledger, budget utilization monitor, and savings goal runway planner built with React, Vite, and Tailwind CSS.
 
-## Live Demo
-- **Live Web App**: https://kirtan061.github.io/finsight-wealth-tracker/
+## Live App
+- https://kirtan061.github.io/finsight-wealth-tracker/
 
-## Features
-- Live **Net Cashflow**, **Income**, **Outflow**, and **Savings Rate** KPIs
-- Multi-currency conversion (`INR`, `GBP`, `USD`)
-- 6-month cashflow comparison chart & category allocation bars
-- Persistent transaction ledger (`localStorage`) + one-click **Export CSV**
+## What It Does
+- **Live 6-Month Cashflow Chart**: Merges ledger entries directly into the rolling monthly series so adding or removing transactions updates bar heights and net cashflow immediately.
+- **Budget Utilization & Thresholds**: Persistent category limits in `localStorage` with healthy, warning (`>= 80%`), and exceeded indicators.
+- **Savings Goal Runway Planner**: Projects months remaining to reach target funds based on your live net monthly cashflow.
+- **Multi-Currency Ledger & CSV Round-Trip**: Record dated transactions, filter by category/type, sort by recency or amount, import existing CSV exports, and export formatted CSVs in `INR`, `GBP`, or `USD`.
 
-## Run Locally
+## Run & Test Locally
 ```bash
 npm install
+npm test
 npm run dev
 ```
